@@ -1,13 +1,13 @@
 {
- "key": "74a7eae1",
+ "key": "fadbf1e4",
  "stars": 1,
- "contributions": 214,
+ "contributions": 216,
  "repos": 6,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4534737
+   4565607
   ],
   [
    "JavaScript",
@@ -100,7 +100,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 30,
     "today": true
    },
@@ -112,14 +112,14 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 5
  },
  "pins": [
   {
    "name": "HOMESCREEN",
    "url": "https://github.com/CapybaraGalaxy/HOMESCREEN",
-   "text": "✦Homescreen reúne todas las herramientas que usas a diario en una misma interfaz moderna, minimalista y útil. Gratis, sin anuncios, local.",
+   "text": "✦ Todas las herramientas que usas a diario en una misma interfaz moderna, minimalista y útil. Gratis, sin anuncios y local.",
    "fork": false,
    "stars": 1,
    "language": "HTML",
@@ -148,7 +148,7 @@
   {
    "name": "HOMESCREEN",
    "url": "https://github.com/CapybaraGalaxy/HOMESCREEN",
-   "text": "✦Homescreen reúne todas las herramientas que usas a diario en una misma interfaz moderna, minimalista y útil. Gratis, sin anuncios, local.",
+   "text": "✦ Todas las herramientas que usas a diario en una misma interfaz moderna, minimalista y útil. Gratis, sin anuncios y local.",
    "fork": false,
    "stars": 1,
    "language": "HTML",
