@@ -1,13 +1,13 @@
 {
- "key": "8be0d5a3",
+ "key": "208312cd",
  "stars": 1,
- "contributions": 218,
+ "contributions": 225,
  "repos": 6,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   4569837
+   4616210
   ],
   [
    "JavaScript",
@@ -15,7 +15,7 @@
   ],
   [
    "CSS",
-   194020
+   221158
   ]
  ],
  "days": [
@@ -120,11 +120,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 8,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
