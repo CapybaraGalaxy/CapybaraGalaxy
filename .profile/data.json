@@ -1,5 +1,5 @@
 {
- "key": "3b0709ff",
+ "key": "96fc7b9c",
  "stars": 1,
  "contributions": 257,
  "repos": 6,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "HTML",
-   4944387
+   4944389
   ],
   [
    "JavaScript",
@@ -122,9 +122,13 @@
    {
     "c": 1,
     "day": 18,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 19,
+    "today": true
+   }
   ]
  ],
  "streak": {
